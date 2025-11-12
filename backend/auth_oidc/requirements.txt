@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+authlib
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+alembic
+databases
+python-multipart
+pydantic

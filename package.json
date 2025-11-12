@@ -1,0 +1,7 @@
+{
+  "name": "mess-nextsteps-root",
+  "private": true,
+  "scripts": {
+    "e2e": "npx cypress open"
+  }
+}
